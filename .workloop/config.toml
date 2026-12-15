@@ -1,0 +1,33 @@
+# Project contract. Commands are the real commands; WorkLoop only reads exit codes.
+[project]
+name = "paper-hub.cn"
+kind = "code"        # code | docs | mixed
+
+[commands]
+check = "true"
+verify = "true"
+# build = "make build"
+# deploy = "./deploy/deploy.sh"   # runs in the project root after every merge
+
+[risk]
+default = "T1"        # fallback when no path rule matches
+auto_merge = ["T0", "T1"]   # merged and deployed without a human
+review = ["T1", "T2"]       # independent review session required
+
+[risk.paths]
+"docs/**" = "T0"
+"tests/**" = "T0"
+"src/**" = "T1"
+
+[pi]
+timeout_minutes = 45
+tools = ["read", "write", "edit", "bash", "grep", "find", "ls"]
+
+[pi.models]                 # environment variable names only, no model ids
+analyst = "WORKLOOP_MODEL_ANALYST"
+implementer = "WORKLOOP_MODEL_IMPL"
+reviewer = "WORKLOOP_MODEL_REVIEW"
+
+[queue]
+max_parallel = 2
+max_attempts = 3
