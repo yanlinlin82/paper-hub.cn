@@ -3,7 +3,7 @@ id: TASK-001
 title: Fill WorkLoop config commands and risk paths
 commit_title: Fill WorkLoop config commands and risk paths
 item: REQ-001
-status: reviewing
+status: merged
 priority: P2
 paths: .workloop/config.toml
 deps: -
@@ -19,6 +19,7 @@ verified_sha: c38eefe6ee85
 verdict: pass
 verdict_sha: c38eefe6ee85
 risk: T1
+merged_sha: fa0fec87a049
 ---
 ## 目标
 
