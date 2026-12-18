@@ -16,3 +16,4 @@
 - 2026-12-18T15:21:28+08:00 · TASK-001 review passed
 - 2026-12-18T15:21:29+08:00 · TASK-001 merged into main at fa0fec87 (risk T1)
 - 2026-12-18T15:21:29+08:00 · REQ-001 accepted, verify passed (20261218-152129-REQ-001-accept)
+- 2026-12-18T15:21:29+08:00 · supervisor exit: tasks: merged=1; done items: REQ-001
