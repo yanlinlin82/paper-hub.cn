@@ -3,12 +3,12 @@ id: TASK-001
 title: Fill WorkLoop config commands and risk paths
 commit_title: Fill WorkLoop config commands and risk paths
 item: REQ-001
-status: queued
+status: running
 priority: P2
 paths: .workloop/config.toml
 deps: -
 verify: grep -q "npm run check" .workloop/config.toml && grep -q "npm run test" .workloop/config.toml && grep -q "backend/\*\*" .workloop/config.toml && grep -q "frontend/\*\*" .workloop/config.toml && ! grep -q "src/\*\*" .workloop/config.toml
-attempts: 0
+attempts: 1
 branch: workloop/TASK-001
 base: 0aad238043e7b6c7f6908faae5ca6b759a9f0daf
 created: 2026-12-18
