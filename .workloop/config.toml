@@ -4,8 +4,8 @@ name = "paper-hub.cn"
 kind = "code"        # code | docs | mixed
 
 [commands]
-check = "true"
-verify = "true"
+check = "npm run check"
+verify = "npm run test"
 # build = "make build"
 # deploy = "./deploy/deploy.sh"   # runs in the project root after every merge
 
@@ -17,7 +17,8 @@ review = ["T1", "T2"]       # independent review session required
 [risk.paths]
 "docs/**" = "T0"
 "tests/**" = "T0"
-"src/**" = "T1"
+"backend/**" = "T1"
+"frontend/**" = "T1"
 
 [pi]
 timeout_minutes = 45
