@@ -3,12 +3,12 @@ id: TASK-001
 title: Fill WorkLoop config commands and risk paths
 commit_title: Fill WorkLoop config commands and risk paths
 item: REQ-001
-status: queued
+status: running
 priority: P2
 paths: .workloop/config.toml
 deps: -
 verify: "python3 -c \"import tomllib,pathlib; c=tomllib.loads(pathlib.Path('.workloop/config.toml').read_text()); rp=c['risk']['paths']; assert c['commands']=={'check':'npm run check','verify':'npm run test'}; assert rp=={'docs/**':'T0','tests/**':'T0','backend/**':'T1','frontend/**':'T1'}; assert c['project']=={'name':'paper-hub.cn','kind':'code'}; assert c['risk']['default']=='T1' and c['risk']['auto_merge']==['T0','T1'] and c['risk']['review']==['T1','T2']; assert c['pi']=={'timeout_minutes':45,'tools':['read','write','edit','bash','grep','find','ls'],'models':{'analyst':'WORKLOOP_MODEL_ANALYST','implementer':'WORKLOOP_MODEL_IMPL','reviewer':'WORKLOOP_MODEL_REVIEW'}}; assert c['queue']=={'max_parallel':2,'max_attempts':3}\""
-attempts: 1
+attempts: 2
 branch: workloop/TASK-001
 base: 0aad238043e7b6c7f6908faae5ca6b759a9f0daf
 created: 2026-12-18
