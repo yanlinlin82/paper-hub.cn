@@ -16,6 +16,9 @@ last_failure: f13db3ec3cc1
 blocked_at: verify
 dec: -
 verified_sha: c38eefe6ee85
+verdict: pass
+verdict_sha: c38eefe6ee85
+risk: T1
 ---
 ## 目标
 
