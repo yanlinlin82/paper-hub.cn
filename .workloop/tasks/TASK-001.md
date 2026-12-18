@@ -3,7 +3,7 @@ id: TASK-001
 title: Fill WorkLoop config commands and risk paths
 commit_title: Fill WorkLoop config commands and risk paths
 item: REQ-001
-status: verifying
+status: reviewing
 priority: P2
 paths: .workloop/config.toml
 deps: -
@@ -15,6 +15,7 @@ created: 2026-12-18
 last_failure: f13db3ec3cc1
 blocked_at: verify
 dec: -
+verified_sha: c38eefe6ee85
 ---
 ## 目标
 
