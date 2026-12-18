@@ -3,7 +3,7 @@ id: TASK-001
 title: Fill WorkLoop config commands and risk paths
 commit_title: Fill WorkLoop config commands and risk paths
 item: REQ-001
-status: running
+status: verifying
 priority: P2
 paths: .workloop/config.toml
 deps: -
