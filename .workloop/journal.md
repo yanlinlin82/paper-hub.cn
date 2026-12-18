@@ -11,3 +11,4 @@
 - 2026-12-18T15:20:45+08:00 · supervisor exit: tasks: blocked=1; blocked: TASK-001(DEC-001); decision DEC-001: verify failed: /bin/sh: line 1: python3 -c "import tomllib,pathlib; c=tomllib.loads(pathlib.Path('.workloop/config.toml').read_text()); rp=c['risk']['paths']; assert c['commands']=={'check':'npm run check','verify':
 - 2026-12-18T15:21:16+08:00 · DEC-001 answered; TASK-001 re-queued
 - 2026-12-18T15:21:16+08:00 · TASK-001 attempt 1 started from 0aad2380
+- 2026-12-18T15:21:21+08:00 · TASK-001 implemented at c38eefe6, verifying
